@@ -1,10 +1,19 @@
+<%-- 
+    Document   : login
+    Created on : 22/09/2025, 20:13:49
+    Author     : Usuario
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar Sesión // para poder comenzar con tu juego de AHORCADO</title>
-    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="Style/estilos1.css">
+    <link rel="stylesheet" href="Style/estilos.css">
+
 </head>
 <body>
 

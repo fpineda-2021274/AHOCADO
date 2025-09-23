@@ -1,3 +1,10 @@
+<%-- 
+    Document   : index
+    Created on : 22/09/2025, 20:13:30
+    Author     : Usuario
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,7 +14,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Carter+One&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="Style/estilos.css">
+    <link rel="stylesheet" href="Style/estilos1.css">
 
     <title>AHORCADO</title>
 </head>
